@@ -144,7 +144,7 @@ export function ServiceDetailTemplate({ service }: ServiceDetailTemplateProps) {
                 <Button
                   variant="accent"
                   size="lg"
-                  className="bg-black text-white hover:bg-black/90"
+                  className="text-black"
                   asChild
                 >
                   <Link href={service.ctaHref}>
