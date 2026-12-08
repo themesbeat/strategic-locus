@@ -176,17 +176,17 @@ export default function HomePage() {
                   <Link href="/careers">Explore Opportunities</Link>
                 </Button>
               </div>
-              <ul className="mt-8 grid max-w-md grid-cols-1 gap-x-6 gap-y-2.5 border-t border-white/15 pt-6 text-xs font-medium text-white/80 sm:grid-cols-2 sm:text-sm">
-                <li className="inline-flex items-center gap-2">
-                  <Compass className="h-4 w-4 text-[#D5B982]" />
+              <ul className="mt-8 flex max-w-xl flex-wrap gap-x-8 gap-y-2.5 border-t border-white/15 pt-6 text-xs font-medium text-white/80 sm:text-sm">
+                <li className="inline-flex items-center gap-2 whitespace-nowrap">
+                  <Compass className="h-4 w-4 shrink-0 text-[#D5B982]" />
                   Pan-India Recruitment Reach
                 </li>
-                <li className="inline-flex items-center gap-2">
-                  <Building2 className="h-4 w-4 text-[#D5B982]" />
+                <li className="inline-flex items-center gap-2 whitespace-nowrap">
+                  <Building2 className="h-4 w-4 shrink-0 text-[#D5B982]" />
                   Multi-Industry Expertise
                 </li>
-                <li className="inline-flex items-center gap-2 sm:col-span-2">
-                  <ShieldCheck className="h-4 w-4 text-[#D5B982]" />
+                <li className="inline-flex items-center gap-2 whitespace-nowrap">
+                  <ShieldCheck className="h-4 w-4 shrink-0 text-[#D5B982]" />
                   Permanent &amp; Contract Staffing
                 </li>
               </ul>
