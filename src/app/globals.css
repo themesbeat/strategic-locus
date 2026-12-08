@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/*
+ * Strategic Locus Design System Tokens
+ * Extracted from approved Google Stitch Design System (node 2237235445419925783).
+ */
+:root {
+  --color-primary: #132c42;
+  --color-primary-foreground: #ffffff;
+  --color-primary-10: #021d32;
+  --color-primary-20: #1a3248;
+  --color-primary-30: #314960;
+  --color-primary-90: #cfe5ff;
+  --color-primary-95: #e8f1ff;
+
+  --color-secondary: #1a3248;
+  --color-secondary-foreground: #ffffff;
+
+  --color-accent: #d5b982;
+  --color-accent-hover: #e0c38b;
+  --color-accent-foreground: #132c42;
+
+  --color-background: #ffffff;
+  --color-surface: #f5f6f7;
+  --color-surface-elevated: #eef1f8;
+
+  --color-text-primary: #252b32;
+  --color-text-secondary: #697586;
+  --color-text-muted: #535f70;
+
+  --color-border: #dfe2e9;
+  --color-border-subtle: #eef1f8;
+
+  --color-success: #15803d;
+  --color-warning: #b45309;
+  --color-error: #b91c1c;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+}
+
+@theme inline {
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-text-primary);
+  --color-primary: var(--color-primary);
+  --color-primary-foreground: var(--color-primary-foreground);
+  --color-secondary: var(--color-secondary);
+  --color-secondary-foreground: var(--color-secondary-foreground);
+  --color-accent: var(--color-accent);
+  --color-accent-foreground: var(--color-accent-foreground);
+  --color-surface: var(--color-surface);
+  --color-surface-elevated: var(--color-surface-elevated);
+  --color-muted: var(--color-text-muted);
+  --color-border: var(--color-border);
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-error: var(--color-error);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
