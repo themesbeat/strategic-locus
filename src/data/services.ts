@@ -176,16 +176,20 @@ export const SERVICES_DATA: ServiceItem[] = [
     slug: "executive-search",
     shortDescription:
       "Discreet, research-led leadership hiring for senior management, functional heads, and strategic roles.",
-    heroHeading: "Leadership Talent Aligned With Your Long-Term Vision.",
+    heroHeading: "Connecting Organisations with",
+    heroHeadingHighlight: "Exceptional Leadership Talent.",
     heroDescription:
-      "Strategic Locus conducts discreet, research-driven executive searches to help organisations appoint senior leaders, functional heads, and plant or business unit directors who can drive measurable organisational outcomes.",
-    heroImage: "/images/service-executive.svg",
-    heroImageAlt: "Executive search and leadership talent advisory",
-    ctaLabel: "Discuss a Leadership Mandate",
+      "Leadership appointments shape the future of organisations. Strategic Locus supports executive hiring through focused talent identification, confidential candidate engagement and structured evaluation for senior-level positions.",
+    heroImage: "/images/hero-executive-search.jpg",
+    heroImageAlt:
+      "Senior Indian business leaders in a corporate boardroom executive search discussion",
+    ctaLabel: "Discuss Your Hiring Requirements",
     ctaHref: "/hire-talent?service=executive-search",
+    overviewHeading: "Building the Right Workforce for Business Success.",
     overview: [
-      "Senior leadership appointments carry significant strategic weight. Whether expanding into new markets, strengthening plant operations, or transforming a commercial function, organisations require leaders with proven judgment and relevant industry context.",
-      "Our executive search practice combines direct market research, confidential outreach, and structured leadership evaluation to connect boards, promoters, and CHROs with high-calibre leadership talent.",
+      "Senior leadership appointments require discretion, strategic market insight, and thorough evaluation. Whether appointing a business unit head, plant director, or functional vice president, organisations need leaders who can execute strategy and guide teams through growth or transformation.",
+      "Traditional job advertisements rarely reach established executives. Strategic Locus conducts targeted market mapping and confidential outreach to identify accomplished leaders aligned with your governance, culture, and commercial priorities.",
+      "We partner directly with boards, CEOs, and CHROs to manage leadership assessments, interview coordination, and final selection discussions with utmost professionalism.",
     ],
     challengesAddressed: [
       {
@@ -206,51 +210,66 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     capabilities: [
       {
-        title: "Dedicated Market Mapping",
+        title: "Leadership Requirement Understanding",
         description:
-          "Comprehensive competitor and adjacent-sector mapping tailored to each leadership brief.",
+          "Aligning on mandate scope, strategic priorities, and leadership competencies with stakeholders.",
       },
       {
-        title: "Confidential Direct Outreach",
+        title: "Executive Talent Mapping",
         description:
-          "Discreet engagement with senior executives not active in the open job market.",
+          "Structured research across relevant sectors and peer organisations to identify proven leaders.",
       },
       {
-        title: "Structured Leadership Assessment",
+        title: "Confidential Candidate Identification",
         description:
-          "In-depth evaluation of leadership track record, stakeholder management, and strategic execution.",
+          "Discreet, direct engagement for sensitive leadership transitions and replacement mandates.",
+      },
+      {
+        title: "Leadership Candidate Assessment",
+        description:
+          "In-depth evaluation of leadership track record, domain depth, and cultural alignment.",
+      },
+      {
+        title: "Interview & Selection Coordination",
+        description:
+          "Coordinating executive stakeholder panels, briefings, and structured selection feedback.",
+      },
+      {
+        title: "Offer Coordination",
+        description:
+          "Supporting senior offer alignment and executive onboarding transition.",
       },
     ],
     deliveryProcess: [
       {
         stepNumber: "01",
-        title: "Executive Brief & Governance Alignment",
+        title: "Understand Requirements",
         description:
-          "Align with leadership stakeholders on strategic mandate, competencies, and confidentiality requirements.",
+          "Understand business objectives, job roles, workforce requirements and hiring expectations.",
       },
       {
         stepNumber: "02",
-        title: "Target Market Research",
+        title: "Talent Sourcing",
         description:
-          "Map relevant organisations, leadership structures, and potential candidate benchmarks.",
+          "Identify suitable candidates through relevant sourcing channels and talent networks.",
       },
       {
         stepNumber: "03",
-        title: "Confidential Approach & Evaluation",
+        title: "Screening & Evaluation",
         description:
-          "Engage prospective leaders discreetly and conduct structured competency discussions.",
+          "Assess candidates against role requirements, qualifications and experience.",
       },
       {
         stepNumber: "04",
-        title: "Shortlist & Stakeholder Interviews",
+        title: "Interview Coordination",
         description:
-          "Present detailed candidate dossiers and facilitate executive panel discussions.",
+          "Coordinate candidate shortlists and interview processes with the client.",
       },
       {
         stepNumber: "05",
-        title: "Offer Structuring & Transition Support",
+        title: "Selection & Joining Support",
         description:
-          "Support executive compensation alignment and smooth onboarding coordination.",
+          "Support the selection, offer and joining coordination process.",
       },
     ],
     rolesSupported: [
@@ -262,10 +281,14 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     relevantIndustrySlugs: [
       "manufacturing-industrial",
+      "hospitality",
       "bfsi",
-      "construction-infrastructure",
-      "healthcare",
+      "logistics-supply-chain",
       "sales-fmcg",
+      "healthcare",
+      "construction-infrastructure",
+      "agriculture",
+      "other-industries",
     ],
     whyStrategicLocus: [
       "Discreet, mandate-specific search methodology without broadcasting sensitive roles.",
@@ -279,14 +302,29 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     faqs: [
       {
-        question: "How do you maintain confidentiality during an executive search?",
+        question: "What is executive search?",
         answer:
-          "Company identity and sensitive role details are shared only after initial qualification and mutual NDA or stakeholder-approved disclosure stages.",
+          "Executive search is a specialised, research-led recruitment approach used to identify and attract senior management and leadership professionals for critical organisational roles.",
       },
       {
-        question: "Which leadership levels are covered under Executive Search?",
+        question: "Which leadership positions can be supported?",
         answer:
-          "Typically VP, Director, Plant Head, Business Unit Head, and CXO-level mandates across corporate and industrial functions.",
+          "We support CXO, Business Unit Head, Plant Director, Vice President, and senior functional leadership appointments across corporate and industrial enterprises.",
+      },
+      {
+        question: "How does confidential executive hiring work?",
+        answer:
+          "Company identity and sensitive mandate details are shared only after initial qualification and stakeholder-approved disclosure stages.",
+      },
+      {
+        question: "Can organisations request a customised search assignment?",
+        answer:
+          "Yes. Every executive search mandate is scoped around your sector benchmarks, leadership competencies, and governance expectations.",
+      },
+      {
+        question: "How do we initiate an executive search?",
+        answer:
+          "Share your leadership mandate through the Discuss Your Hiring Requirements link or contact our team directly to schedule a confidential briefing.",
       },
     ],
     seoTitle: "Executive Search & Leadership Hiring in India",
@@ -299,17 +337,21 @@ export const SERVICES_DATA: ServiceItem[] = [
     name: "Contract Manpower & Staffing",
     slug: "contract-manpower",
     shortDescription:
-      "Flexible workforce sourcing for project-based, seasonal, and operational manpower requirements.",
-    heroHeading: "Agile Workforce Sourcing for Dynamic Business Needs.",
+      "Flexible workforce solutions for businesses that require operational agility, workforce scalability and reliable manpower support.",
+    heroHeading: "Flexible Workforce Solutions for",
+    heroHeadingHighlight: "Changing Business Needs.",
     heroDescription:
-      "Strategic Locus helps organisations source qualified contract and project-based personnel to meet seasonal demand, operational peaks, and specialised project timelines across India.",
-    heroImage: "/images/service-contract.svg",
-    heroImageAlt: "Contract manpower and flexible workforce sourcing",
-    ctaLabel: "Discuss Contract Staffing Needs",
+      "Strategic Locus supports organisations with contract manpower sourcing and staffing requirements. We help businesses identify suitable workforce talent for operational, technical and business requirements across relevant industries.",
+    heroImage: "/images/hero-contract-manpower.jpg",
+    heroImageAlt:
+      "Indian operations supervisor and logistics workforce team coordinating deployment",
+    ctaLabel: "Discuss Your Hiring Requirements",
     ctaHref: "/hire-talent?service=contract-manpower",
+    overviewHeading: "Building the Right Workforce for Business Success.",
     overview: [
-      "Businesses frequently face fluctuating project workloads, plant expansions, or time-bound operational initiatives where permanent headcount alone is not optimal.",
-      "Strategic Locus supports flexible workforce sourcing by identifying, screening, and coordinating qualified personnel tailored to your project duration, skill requirements, and location needs. Engagement and employment structures are configured according to your organisation's approved operating model.",
+      "Modern enterprises frequently experience project-based demand cycles, seasonal production peaks, and regional expansion initiatives that call for agile workforce planning beyond permanent headcount.",
+      "Plant heads, operations managers, and procurement teams rely on dependable manpower sourcing to keep facilities running smoothly without compromising candidate quality. Strategic Locus helps identify, screen, and coordinate contract workforce talent aligned to your operational specifications.",
+      "Every staffing engagement is structured around your agreed scope, skill requirements, and deployment locations across India.",
     ],
     challengesAddressed: [
       {
@@ -330,45 +372,66 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     capabilities: [
       {
-        title: "Rapid Candidate Mobilisation",
+        title: "Contract Workforce Sourcing",
         description:
-          "Pre-screened talent pools for faster turnaround on project and contract requirements.",
+          "Targeted sourcing of qualified contract personnel across functional and operational roles.",
       },
       {
-        title: "Skill & Readiness Verification",
+        title: "Skilled & Semi-Skilled Manpower",
         description:
-          "Screening for role readiness, shift flexibility, and location availability.",
+          "Identifying trade-qualified technicians, operators, and support personnel for industrial and commercial sites.",
       },
       {
-        title: "Configurable Engagement Model",
+        title: "Technical & Operational Staffing",
         description:
-          "Flexible sourcing aligned with client-specific onboarding and engagement preferences.",
+          "Workforce support for warehousing, logistics, plant operations, and site-level teams.",
+      },
+      {
+        title: "Workforce Requirement Coordination",
+        description:
+          "Structured intake of headcount, shift, and location requirements with client operations teams.",
+      },
+      {
+        title: "Deployment Coordination",
+        description:
+          "Coordinating shortlisted candidate availability, documentation, and site joining schedules.",
+      },
+      {
+        title: "Staffing Administration Support, Where Applicable",
+        description:
+          "Coordinated staffing administration support aligned with the agreed client engagement model.",
       },
     ],
     deliveryProcess: [
       {
         stepNumber: "01",
-        title: "Requirement & Scope Definition",
+        title: "Understand Requirements",
         description:
-          "Define role skills, duration, headcount, shift/location needs, and engagement structure.",
+          "Understand business objectives, job roles, workforce requirements and hiring expectations.",
       },
       {
         stepNumber: "02",
-        title: "Targeted Talent Sourcing",
+        title: "Talent Sourcing",
         description:
-          "Mobilise candidates from active talent networks matching location and availability.",
+          "Identify suitable candidates through relevant sourcing channels and talent networks.",
       },
       {
         stepNumber: "03",
-        title: "Screening & Client Selection",
+        title: "Screening & Evaluation",
         description:
-          "Verify experience and readiness before presenting candidates for client approval.",
+          "Assess candidates against role requirements, qualifications and experience.",
       },
       {
         stepNumber: "04",
-        title: "Onboarding Coordination",
+        title: "Interview Coordination",
         description:
-          "Coordinate joining schedules and documentation handover with client teams.",
+          "Coordinate candidate shortlists and interview processes with the client.",
+      },
+      {
+        stepNumber: "05",
+        title: "Selection & Joining Support",
+        description:
+          "Support the selection, offer and joining coordination process.",
       },
     ],
     rolesSupported: [
@@ -379,11 +442,15 @@ export const SERVICES_DATA: ServiceItem[] = [
       "Technical & Maintenance Specialists",
     ],
     relevantIndustrySlugs: [
-      "logistics-supply-chain",
       "manufacturing-industrial",
-      "construction-infrastructure",
-      "sales-fmcg",
       "hospitality",
+      "bfsi",
+      "logistics-supply-chain",
+      "sales-fmcg",
+      "healthcare",
+      "construction-infrastructure",
+      "agriculture",
+      "other-industries",
     ],
     whyStrategicLocus: [
       "Responsive turnaround for urgent and time-bound workforce needs.",
@@ -397,19 +464,34 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     faqs: [
       {
-        question: "How quickly can contract personnel be sourced?",
+        question: "What is contract manpower staffing?",
         answer:
-          "Timelines depend on role complexity, location, and headcount volume. Standard operational and support roles are typically mobilised faster through our active candidate network.",
+          "Contract manpower staffing involves sourcing and coordinating workforce personnel for fixed-term, project-based, or flexible operational requirements.",
       },
       {
-        question: "Can engagement terms be tailored to our internal HR policies?",
+        question: "Which types of workforce can be sourced?",
         answer:
-          "Yes. Our contract manpower sourcing is structured to align with your organisation's approved employment and onboarding framework.",
+          "We source skilled, semi-skilled, technical, operational, and business support personnel aligned to your specific industry and site needs.",
+      },
+      {
+        question: "Can organisations request manpower for multiple locations?",
+        answer:
+          "Yes. We support multi-location staffing requirements across industrial corridors, warehouses, and regional offices throughout India.",
+      },
+      {
+        question: "How are workforce requirements evaluated?",
+        answer:
+          "Our team reviews role specifications, required certifications or trade experience, location details, and onboarding timelines directly with your operations and HR stakeholders.",
+      },
+      {
+        question: "How can a company discuss a staffing requirement?",
+        answer:
+          "Use the Discuss Your Hiring Requirements button or contact our team directly to review your workforce scope and engagement model.",
       },
     ],
-    seoTitle: "Contract Manpower & Flexible Staffing Solutions",
+    seoTitle: "Contract Manpower & Staffing Services in India",
     metaDescription:
-      "Flexible contract manpower sourcing for project-based, seasonal, and operational workforce requirements across India.",
+      "Flexible contract manpower sourcing and staffing solutions across India for operational, technical, and business requirements.",
     featured: true,
   },
   {
@@ -417,17 +499,20 @@ export const SERVICES_DATA: ServiceItem[] = [
     name: "Bulk & Volume Hiring",
     slug: "bulk-hiring",
     shortDescription:
-      "Structured high-volume recruitment drives for multi-location expansions, new facilities, and frontline teams.",
-    heroHeading: "Scale Teams Rapidly Without Compromising Screening Rigour.",
+      "Structured recruitment programmes for businesses with high-volume, multi-location or time-sensitive hiring requirements.",
+    heroHeading: "Scaling Recruitment to Meet",
+    heroHeadingHighlight: "Your Business Demands.",
     heroDescription:
-      "Strategic Locus executes structured bulk and volume hiring programmes for organisations launching new facilities, expanding distribution networks, or scaling frontline operations across multiple Indian cities.",
-    heroImage: "/images/service-bulk.svg",
-    heroImageAlt: "Bulk and volume hiring operations",
-    ctaLabel: "Plan a Volume Hiring Drive",
+      "When organisations need to recruit multiple employees within defined business timelines, a structured hiring approach becomes essential. Strategic Locus supports bulk and volume recruitment through coordinated sourcing, screening and interview management.",
+    heroImage: "/images/hero-corporate.jpg",
+    heroImageAlt: "Organised large-scale corporate recruitment drive in India",
+    ctaLabel: "Discuss Your Hiring Requirements",
     ctaHref: "/hire-talent?service=bulk-hiring",
+    overviewHeading: "Building the Right Workforce for Business Success.",
     overview: [
-      "High-volume hiring requires operational discipline. Without a structured funnel, large recruitment drives quickly overwhelm internal HR teams with unscreened applicants and inconsistent interview standards.",
-      "We manage end-to-end sourcing campaigns, structured batch screening, and multi-location interview coordination so your hiring managers meet pre-qualified candidates ready to join.",
+      "New facility launches, regional sales expansions, and operational ramp-ups require hiring teams at scale without sacrificing candidate screening standards.",
+      "Internal HR teams often face logistical bottlenecks when coordinating hundreds of applicants across multiple cities or job categories. Strategic Locus brings structured campaign planning, pre-screening, and organised interview drives to simplify volume recruitment.",
+      "Our teams coordinate closely with your hiring managers and site leads to keep selection, offer rollout, and joining schedules moving smoothly.",
     ],
     challengesAddressed: [
       {
@@ -448,45 +533,66 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
     capabilities: [
       {
-        title: "Campaign & Drive Management",
+        title: "Bulk Hiring Requirement Planning",
         description:
-          "Coordinated hiring drives tailored to target geographies and role profiles.",
+          "Structuring headcount targets, role criteria, and campaign schedules around expansion milestones.",
       },
       {
-        title: "Standardised Batch Screening",
+        title: "Multi-Location Recruitment Support",
         description:
-          "Consistent evaluation rubrics across high-volume candidate cohorts.",
+          "Coordinated hiring across metropolitan centres, Tier-2 cities, and industrial hubs.",
       },
       {
-        title: "Structured Pipeline Reporting",
+        title: "Recruitment Drive Coordination",
         description:
-          "Regular visibility into sourcing, shortlist, interview, and offer progress.",
+          "Organising structured walk-in or scheduled assessment drives with pre-screened applicants.",
+      },
+      {
+        title: "Candidate Sourcing & Screening",
+        description:
+          "Filtering high-volume talent pools against agreed qualifications and role readiness.",
+      },
+      {
+        title: "Interview Scheduling",
+        description:
+          "Managing panel calendars, candidate attendance, and structured interview flow.",
+      },
+      {
+        title: "Selection & Joining Coordination",
+        description:
+          "Tracking offer acceptance and onboarding readiness across selected cohorts.",
       },
     ],
     deliveryProcess: [
       {
         stepNumber: "01",
-        title: "Volume & Location Planning",
+        title: "Understand Requirements",
         description:
-          "Map target headcount by location, role profile, and phased joining dates.",
+          "Understand business objectives, job roles, workforce requirements and hiring expectations.",
       },
       {
         stepNumber: "02",
-        title: "Multi-Channel Sourcing Activation",
+        title: "Talent Sourcing",
         description:
-          "Launch targeted outreach across regional talent pools and local networks.",
+          "Identify suitable candidates through relevant sourcing channels and talent networks.",
       },
       {
         stepNumber: "03",
-        title: "Batch Screening & Drive Execution",
+        title: "Screening & Evaluation",
         description:
-          "Conduct structured initial screening and coordinate client interview drives.",
+          "Assess candidates against role requirements, qualifications and experience.",
       },
       {
         stepNumber: "04",
-        title: "Offer Rollout & Joining Tracking",
+        title: "Interview Coordination",
         description:
-          "Track candidate confirmations and support smooth batch onboarding.",
+          "Coordinate candidate shortlists and interview processes with the client.",
+      },
+      {
+        stepNumber: "05",
+        title: "Selection & Joining Support",
+        description:
+          "Support the selection, offer and joining coordination process.",
       },
     ],
     rolesSupported: [
@@ -497,11 +603,15 @@ export const SERVICES_DATA: ServiceItem[] = [
       "Hospitality & Facility Operations Teams",
     ],
     relevantIndustrySlugs: [
-      "sales-fmcg",
-      "logistics-supply-chain",
       "manufacturing-industrial",
       "hospitality",
       "bfsi",
+      "logistics-supply-chain",
+      "sales-fmcg",
+      "healthcare",
+      "construction-infrastructure",
+      "agriculture",
+      "other-industries",
     ],
     whyStrategicLocus: [
       "Dedicated drive coordination built for multi-location scale.",
@@ -511,21 +621,36 @@ export const SERVICES_DATA: ServiceItem[] = [
     relatedServiceSlugs: [
       "contract-manpower",
       "industrial-manpower",
-      "permanent-recruitment",
+      "recruitment-process-outsourcing",
     ],
     faqs: [
       {
-        question: "How many locations can you support simultaneously?",
+        question: "What is bulk recruitment?",
         answer:
-          "We coordinate multi-city and regional hiring drives across India based on your rollout schedule and target locations.",
+          "Bulk recruitment is a structured hiring programme designed to source, screen, and coordinate interviews for a large number of vacancies within a defined business timeframe.",
       },
       {
-        question: "Can you support both permanent and contract bulk hiring?",
+        question: "Can Strategic Locus support multiple vacancies?",
         answer:
-          "Yes. Volume hiring programmes can be structured for permanent onboarding or flexible project staffing depending on your requirement.",
+          "Yes. We manage multi-position recruitment campaigns across single or multiple job categories simultaneously.",
+      },
+      {
+        question: "Can hiring drives be organised across different locations?",
+        answer:
+          "Yes. We coordinate multi-city and regional hiring drives across metropolitan centres, Tier-2 cities, and industrial hubs throughout India.",
+      },
+      {
+        question: "Which industries can use bulk hiring?",
+        answer:
+          "Retail, FMCG, logistics, manufacturing, BFSI, hospitality, and healthcare organisations regularly use our bulk hiring programmes for frontline and operational scale.",
+      },
+      {
+        question: "How should employers submit bulk hiring requirements?",
+        answer:
+          "Use the Discuss Your Hiring Requirements link to share your headcount targets, target locations, and onboarding timeline.",
       },
     ],
-    seoTitle: "Bulk & Volume Hiring Solutions in India",
+    seoTitle: "Bulk & Volume Recruitment Services in India",
     metaDescription:
       "Structured bulk and high-volume recruitment drives across India for frontline, sales, logistics, and operational teams.",
     featured: true,

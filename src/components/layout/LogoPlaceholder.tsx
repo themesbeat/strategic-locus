@@ -28,7 +28,7 @@ export function LogoPlaceholder({ variant = "light" }: LogoPlaceholderProps) {
         }
       >
         <Image
-          src="/logo/Strategic Locus.jpg"
+          src="/logo/Strategic Locus.png"
           alt="Strategic Locus"
           width={290}
           height={156}

@@ -93,15 +93,27 @@ export function SiteFooter() {
             <ul className="mt-4 space-y-3 text-sm text-white/75">
               <li className="flex items-start gap-2.5">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#D5B982]" />
-                <span>{SITE_CONFIG.contactPlaceholders.phone}</span>
+                <a
+                  href={`tel:${SITE_CONFIG.contactPlaceholders.phone}`}
+                  className="transition-colors hover:text-white"
+                >
+                  {SITE_CONFIG.contactPlaceholders.phone}
+                </a>
               </li>
               <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#D5B982]" />
-                <span>{SITE_CONFIG.contactPlaceholders.email}</span>
+                <a
+                  href={`mailto:${SITE_CONFIG.contactPlaceholders.email}`}
+                  className="transition-colors hover:text-white"
+                >
+                  {SITE_CONFIG.contactPlaceholders.email}
+                </a>
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D5B982]" />
-                <span>{SITE_CONFIG.contactPlaceholders.address}</span>
+                <span className="whitespace-pre-line">
+                  {SITE_CONFIG.contactPlaceholders.address}
+                </span>
               </li>
             </ul>
           </div>

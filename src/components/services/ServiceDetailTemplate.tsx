@@ -126,7 +126,7 @@ export function ServiceDetailTemplate({ service }: ServiceDetailTemplateProps) {
                 <span className="h-px w-6 bg-[#D5B982]" aria-hidden="true" />
                 {service.name}
               </p>
-              <h1 className="mt-4 max-w-[540px] text-[34px] font-bold leading-[42px] tracking-[-0.02em] text-white lg:text-[50px] lg:leading-[56px]">
+              <h1 className="mt-4 max-w-[560px] text-[34px] font-bold leading-[42px] tracking-[-0.02em] text-white lg:text-[48px] lg:leading-[54px]">
                 {service.heroHeading}
                 {service.heroHeadingHighlight && (
                   <>
@@ -197,7 +197,7 @@ export function ServiceDetailTemplate({ service }: ServiceDetailTemplateProps) {
                 <span className="h-px w-5 bg-[#D5B982]" aria-hidden="true" />
                 Overview
               </p>
-              <h2 className="mt-3 text-[28px] font-bold leading-[36px] tracking-[-0.02em] text-[#132C42] lg:text-[36px] lg:leading-[44px]">
+              <h2 className="mt-3 max-w-[340px] text-[28px] font-bold leading-[36px] tracking-[-0.02em] text-[#132C42] lg:text-[36px] lg:leading-[44px]">
                 {service.overviewHeading ??
                   `How We Support Your ${service.name} Goals`}
               </h2>

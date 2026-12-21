@@ -50,16 +50,28 @@ export default function ContactUsPage() {
               </h2>
               <div className="mt-4 space-y-3 text-sm text-[var(--color-text-secondary)]">
                 <p>
-                  <strong className="text-foreground">Office:</strong>{" "}
-                  {SITE_CONFIG.contactPlaceholders.address}
+                  <strong className="text-foreground">Office:</strong>
+                  <span className="mt-1 block whitespace-pre-line">
+                    {SITE_CONFIG.contactPlaceholders.address}
+                  </span>
                 </p>
                 <p>
                   <strong className="text-foreground">Email:</strong>{" "}
-                  {SITE_CONFIG.contactPlaceholders.email}
+                  <a
+                    href={`mailto:${SITE_CONFIG.contactPlaceholders.email}`}
+                    className="hover:text-foreground hover:underline"
+                  >
+                    {SITE_CONFIG.contactPlaceholders.email}
+                  </a>
                 </p>
                 <p>
                   <strong className="text-foreground">Phone:</strong>{" "}
-                  {SITE_CONFIG.contactPlaceholders.phone}
+                  <a
+                    href={`tel:${SITE_CONFIG.contactPlaceholders.phone}`}
+                    className="hover:text-foreground hover:underline"
+                  >
+                    {SITE_CONFIG.contactPlaceholders.phone}
+                  </a>
                 </p>
               </div>
             </div>
